@@ -74,7 +74,7 @@ author_profile: true
 
 **Teste 3**
   - Conteúdo: Quadrados mínimos linear e não linear
-  - **Data: ---**
+  - **Data: 08/12/26 (terça-feira)**
 
 <!--- **Avaliação 2**
   - **Lista de exercícios**
