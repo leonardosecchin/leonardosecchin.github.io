@@ -37,17 +37,17 @@ If you are unable to download a paper, please [email me](mailto:leonardosecchin@
 
 1. **A hybrid combinatorial-continuous strategy for solving molecular distance geometry problems** [[doi](https://doi.org/10.1007/s10898-026-01645-2)] [[preprint](https://arxiv.org/abs/2510.19970)]  
    L. D. Secchin, W. da Rocha, M. da Rosa, L. Liberti, C. Lavor  
-   To appear in Journal of Global Optimization, 2026  
+   To appear in Journal of Global Optimization, 2027  
    *Codes available at [github.com/leonardosecchin/MDGP.jl](https://github.com/leonardosecchin/MDGP.jl)*
 
-1. **An Angle-Based Algorithmic Framework for the Interval Discretizable Distance Geometry Problem** [[preprint](https://arxiv.org/abs/2508.09143)]  
+1. **An Angle-Based Algorithmic Framework for the Interval Discretizable Distance Geometry Problem** [[doi](https://doi.org/10.1007/s10898-026-01651-4)] [[preprint](https://arxiv.org/abs/2508.09143)]  
    W. da Rocha, C. Lavor, L. Liberti, L. de M. Costa, L. D. Secchin, T. E. Malliavin  
-   To appear in Journal of Global Optimization, 2026  
+   To appear in Journal of Global Optimization, 2027  
    *Codes available at [github.com/wdarocha/benchmarks](https://github.com/wdarocha/benchmarks)*
 
 1. **A flexible block coordinate descent method for unconstrained optimization under Hölder continuity** [[doi](https://doi.org/10.1007/s10589-026-00827-8)] [[preprint](https://optimization-online.org/?p=34281)]  
    V. S. Amaral, R. Andreani, L. D. Secchin, G. N. Silva  
-   To appear in Computational Optimization and Applications, 2026  
+   To appear in Computational Optimization and Applications, 2027  
    *Codes available at [github.com/leonardosecchin/BCD.jl](https://github.com/leonardosecchin/BCD.jl)*
 
 1. **A new constant-rank-type condition related to MFCQ and local error bounds** [[doi](https://doi.org/10.1007/s10957-026-02965-9)] [[preprint](https://optimization-online.org/?p=28999)]  
