@@ -65,8 +65,8 @@ author_profile: true
   - **Data: 01/12/26 (terça-feira)**
 
 **Teste 3**
-  - Conteúdo: ---
-  - **Data: ---**
+  - Conteúdo: Programação dinâmica
+  - **Data: 14/12/26 (segunda-feira)**
 
 <!--- **PROVA FINAL**
   - **Prova escrita**
