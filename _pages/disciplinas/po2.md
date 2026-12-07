@@ -88,6 +88,7 @@ author_profile: true
 - [LISTA 3 - Simplex de rede para problemas de fluxo de custo mínimo](https://drive.google.com/file/d/1AQ6UaArvE9V4gXx47UtmwfZYNumeFBJt/view?usp=sharing)
 - [LISTA 4 - Problema de transporte](https://drive.google.com/file/d/1P3SFDCTVbzOEeYExv1Zo4LLg3t4tO_Nu/view?usp=sharing)
 - [LISTA 5 - Problema do menor caminho](https://drive.google.com/file/d/1kLAnm3aszbhlCwtDPeso0gc_ZFokqAjB/view?usp=sharing)
+- [LISTA 6 - Programação dinâmica](https://drive.google.com/file/d/18q1boesTtpVlqCBUl2KbUes5Ijn_FeCy/view?usp=sharing)
 
 <!-- ## Trabalhos computacionais -->
 
