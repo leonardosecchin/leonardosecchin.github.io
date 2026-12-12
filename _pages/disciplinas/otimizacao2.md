@@ -92,11 +92,10 @@ author_profile: true
 <!--   - Valor: 10,0 pontos -->
 <!--   - **Data: ----** -->
 
-<!--- **PROVA FINAL**
-  - **Prova escrita**
+**PROVA FINAL**
   - Conteúdo: toda a matéria
   - Valor: 10,0 pontos
-  - **Data: 19/12/23 (terça-feira)**-->
+  - **Data: 17/12/26 (quinta-feira)**
 
 
 ## Critérios para aprovação
