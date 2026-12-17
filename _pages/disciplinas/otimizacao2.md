@@ -5,10 +5,10 @@ permalink: /otimizacao2/
 author_profile: true
 ---
 
-## Horários das aulas
+<!--## Horários das aulas
 
 - Terças-feiras de 12:00 as 14:00 (Sala 18 Eixo 3)
-- Quintas-feiras de 9:00 as 11:00 (Sala 12 Eixo 3, LABMAT)
+- Quintas-feiras de 9:00 as 11:00 (Sala 12 Eixo 3, LABMAT)-->
 
 
 ## [Ementa e programa](http://www.matematicaaplicada.saomateus.ufes.br/sites/matematicaaplicada.saomateus.ufes.br/files/field/anexo/Otimiza%C3%A7%C3%A3o%20II%20-%20DMA12296.pdf)
@@ -53,10 +53,10 @@ author_profile: true
 
 ## Formas de avaliação
 
-- provas escritas, listas de exercícios, trabalhos computacionais ou apresentações orais.
+- testes ou provas escritas, listas de exercícios, trabalhos computacionais ou apresentações orais.
 
 
-## Avaliações
+<!--## Avaliações
 
 **Avaliação 1**
   - **Lista de exercícios**
@@ -74,7 +74,7 @@ author_profile: true
 
 **Teste 3**
   - Conteúdo: Quadrados mínimos linear e não linear
-  - **Data: 08/12/26 (terça-feira)**
+  - **Data: 08/12/26 (terça-feira)**-->
 
 <!--- **Avaliação 2**
   - **Lista de exercícios**
@@ -92,10 +92,10 @@ author_profile: true
 <!--   - Valor: 10,0 pontos -->
 <!--   - **Data: ----** -->
 
-**PROVA FINAL**
+<!--**PROVA FINAL**
   - Conteúdo: toda a matéria
   - Valor: 10,0 pontos
-  - **Data: 17/12/26 (quinta-feira)**
+  - **Data: 17/12/26 (quinta-feira)**-->
 
 
 ## Critérios para aprovação

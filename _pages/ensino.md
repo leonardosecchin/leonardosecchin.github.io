@@ -7,10 +7,10 @@ author_profile: true
 
 Se está procurando por Iniciação Científica ou TCC, [clique aqui](/ic).
 
-## DISCIPLINAS 2026/2
+## DISCIPLINAS 2027/1
 
-- [**Otimização 2**](/otimizacao2/)
-- [**Pesquisa Operacional 2**](/po2/)
+- [**Otimização 1**](/otimizacao1/)
+- [**Pesquisa Operacional 1**](/po1/)
 
 ## A linguagem de programação Julia
 

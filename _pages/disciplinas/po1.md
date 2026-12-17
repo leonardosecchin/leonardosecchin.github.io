@@ -44,7 +44,7 @@ author_profile: true
 
 ## Formas de avaliação
 
-- provas escritas, listas de exercícios, trabalhos computacionais ou apresentações orais.
+- testes ou provas escritas, listas de exercícios, trabalhos computacionais ou apresentações orais.
 
 
 <!--## Avaliações

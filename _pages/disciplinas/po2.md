@@ -5,10 +5,10 @@ permalink: /po2/
 author_profile: true
 ---
 
-## Horários das aulas
+<!--## Horários das aulas
 
 - Segundas-feiras de 12:00 as 14:00 (Sala 18 Eixo 3, LABMAT)
-- Terças-feiras de 16:00 as 18:00 (Sala 18 Eixo 3, LABMAT)
+- Terças-feiras de 16:00 as 18:00 (Sala 18 Eixo 3, LABMAT)-->
 
 
 ## [Ementa e programa](https://matematicaaplicada.saomateus.ufes.br/sites/matematicaaplicada.saomateus.ufes.br/files/field/anexo/Pesquisa%20Operacional%20II%20-%20DMA12297.pdf)
@@ -46,10 +46,10 @@ author_profile: true
 
 ## Formas de avaliação
 
-- provas escritas, listas de exercícios, trabalhos computacionais ou apresentações orais.
+- testes ou provas escritas, listas de exercícios, trabalhos computacionais ou apresentações orais.
 
 
-## Avaliações
+<!--## Avaliações
 
 **Prova 1**
   - Conteúdo: o modelo de programação linear inteira mista, relaxação linear, pré-processamento, branch-and-bound, método de planos de corte, branch-and-cut
@@ -68,7 +68,7 @@ author_profile: true
   - Conteúdo: Programação dinâmica
   - **Data: 14/12/26 (segunda-feira)**
 
-<!--- **PROVA FINAL**
+**PROVA FINAL**
   - **Prova escrita**
   - Conteúdo: toda a matéria
   - Valor: 10,0 pontos
